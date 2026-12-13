@@ -22,7 +22,7 @@ export function SkillsSection() {
 
   return <section id="skills" className="skills-section section-shell section-space" aria-labelledby="skills-title">
     <div className="skills-heading">
-      <div><span className="section-kicker">THE TOOLS BEHIND THE WORK</span><h2 id="skills-title">A flexible toolkit.<br /><em>A considered approach.</em></h2></div>
+      <div><span className="section-kicker">THE TOOLS BEHIND THE WORK</span><h2 id="skills-title">A flexible toolkit.<br /><em>The right tool for the job.</em></h2></div>
       <p>From custom WordPress builds to polished front ends, I pick the tools that make sense for the project.</p>
     </div>
     <div className="skills-grid">

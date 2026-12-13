@@ -37,7 +37,7 @@ export default function Home() {
 
     <ExpertiseTicker />
 
-    <section id="about" className="about-section section-shell section-space" aria-labelledby="about-title"><div className="section-heading reveal-on-scroll"><span className="section-kicker">01 / THE PERSON BEHIND THE PIXELS</span><h2 id="about-title">Thoughtful builds.<br /><em>Real world impact.</em></h2><figure className="about-portrait"><Image src="/adetunji-headshot.png" alt="Portrait of Adetunji Tiamiyu, the developer behind Tialuxe Tech" width={560} height={560} /><figcaption>ADETUNJI TIAMIYU<br /><span>THE DEVELOPER BEHIND TIALUXE TECH</span></figcaption></figure></div><div className="about-content reveal-on-scroll"><p className="lead">Good websites don&apos;t just look good. They make life easier for the people using them.</p><p>I&apos;m Adetunji, a developer working across WordPress, commerce and modern front ends. I care about how a site moves, how it reads, how it works on a phone, and what happens after launch.</p><p>My approach is collaborative and practical: understand the problem, choose the right tools, and keep polishing until the experience feels right.</p><Link className="inline-link" href="/#contact">A little about your idea? <span aria-hidden="true">↗</span></Link></div></section>
+    <section id="about" className="about-section section-shell section-space" aria-labelledby="about-title"><div className="section-heading reveal-on-scroll"><span className="section-kicker">01 / THE PERSON BEHIND THE PIXELS</span><h2 id="about-title">Thoughtful builds.<br /><em>Real world impact.</em></h2><figure className="about-portrait"><Image src="/adetunji-headshot.png" alt="Portrait of Adetunji Tiamiyu, the developer behind Tialuxe Tech" width={560} height={560} /><figcaption>ADETUNJI TIAMIYU<br /><span>THE DEVELOPER BEHIND TIALUXE TECH</span></figcaption></figure></div><div className="about-content reveal-on-scroll"><p className="lead">Good websites don&apos;t just look good. They make life easier for the people using them.</p><p>I&apos;m Adetunji, a developer working across WordPress, commerce and modern front ends. I care about how a site moves, how it reads, how it works on a phone, and what happens after launch.</p><p>My approach is simple: we talk about what you actually need, I pick the right tools for the job, and I keep polishing until it feels right.</p><Link className="inline-link" href="/#contact">A little about your idea? <span aria-hidden="true">↗</span></Link></div></section>
 
     <StatsBand />
 
@@ -57,9 +57,9 @@ export default function Home() {
         <div className="channel-row">
           <div className="channel-card">
             <ChannelIcon path={phonePath} />
-            <div className="channel-body"><strong>Call me</strong><a href="tel:+2348155356235">0815 535 6235</a><a href="tel:+2349123818080">0912 381 8080</a></div>
+            <div className="channel-body"><strong>Call me</strong><a href="tel:+2348155356235">0815 535 6235</a><a href="tel:+2348104785197">0810 478 5197</a></div>
           </div>
-          <a className="channel-card" href="https://wa.me/2348155356235" target="_blank" rel="noreferrer">
+          <a className="channel-card" href="https://wa.me/2348104785197" target="_blank" rel="noreferrer">
             <ChannelIcon path={siWhatsapp.path} />
             <div className="channel-body"><strong>WhatsApp</strong><span>Chat or voice note</span></div>
           </a>

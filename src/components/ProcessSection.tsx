@@ -2,9 +2,9 @@ import type { CSSProperties } from "react";
 
 const steps = [
   { number: "01", title: "Listen & map it out", text: "Every project starts with your goals, your users, and the boring constraints too. We agree on the problem before anyone touches code.", bg: "#a7e8bd", ink: "#16301f", tag: "DISCOVERY" },
-  { number: "02", title: "Design & build", text: "I design and build in the open — you see real progress early and often, and nothing ships that you have not already seen and approved.", bg: "#748ffc", ink: "#ffffff", tag: "BUILD" },
-  { number: "03", title: "Launch & polish", text: "Launch day is not the finish line. I test on real devices, measure what matters, and keep polishing until it feels right everywhere.", bg: "#ffa94d", ink: "#4a2508", tag: "LAUNCH" },
-  { number: "04", title: "Support & grow", text: "After launch I stick around: updates, fixes, SEO and performance care — so the site keeps working as hard as you do.", bg: "#63e6be", ink: "#0d3a2c", tag: "AFTER CARE" },
+  { number: "02", title: "Design & build", text: "I build in the open. You see progress early and often, and nothing ships without your sign-off.", bg: "#748ffc", ink: "#ffffff", tag: "BUILD" },
+  { number: "03", title: "Launch & polish", text: "Launch day isn't the finish line. I test on real devices and keep polishing until it feels right everywhere.", bg: "#ffa94d", ink: "#4a2508", tag: "LAUNCH" },
+  { number: "04", title: "Support & grow", text: "After launch I stick around — updates, fixes, SEO and performance care, so the site keeps earning its keep.", bg: "#63e6be", ink: "#0d3a2c", tag: "AFTER CARE" },
 ];
 
 export function ProcessSection() {
