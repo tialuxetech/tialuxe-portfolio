@@ -60,7 +60,7 @@ export function HeroWorkbench() {
     <div className="builder-window">
       <div className="builder-toolbar"><div className="builder-dots" aria-hidden="true"><i /><i /><i /></div><span>tialuxe / studio</span><span className="builder-toolbar-status"><i /> LIVE PREVIEW</span></div>
       <div className="builder-body">
-        <div className="builder-sidebar"><div className="builder-sidebar-brand">T<span>.</span></div><span className="builder-sidebar-caption">BUILD</span><div className="builder-rail-icons" aria-hidden="true"><span>▦</span><span>◫</span><span>✳</span></div><span className="builder-sidebar-caption">01—03</span></div>
+        <div className="builder-sidebar"><div className="builder-sidebar-brand">T<span>.</span></div><span className="builder-sidebar-caption">BUILD</span><div className="builder-rail-icons" aria-hidden="true"><span>▦</span><span>◫</span><span>✳</span></div><span className="builder-sidebar-caption">01/03</span></div>
         <div className="builder-preview"><div className="builder-preview-top"><strong>tialuxe<span>.</span></strong><span>WORK &nbsp; ABOUT &nbsp; CONTACT</span><i aria-hidden="true">↗</i></div><div className="builder-preview-main" key={active}><span className="builder-preview-kicker">DIGITAL EXPERIENCES / 2026</span><h3>{mode.title}<br /><em>{mode.accent}</em></h3><span className="builder-preview-line" /><div className="builder-preview-art" aria-hidden="true"><span /><span /><span /></div></div><div className="builder-preview-bottom"><span>SCROLL TO EXPLORE</span><span>DESIGN × DEVELOPMENT</span></div></div>
       </div>
     </div>

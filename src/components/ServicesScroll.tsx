@@ -3,9 +3,9 @@
 import { useEffect, useRef, type CSSProperties } from "react";
 
 const services = [
-  { number: "01", title: "WordPress & platforms", text: "Custom WordPress builds, memberships, and the PHP work that makes a platform fit the people using it.", tags: ["WORDPRESS", "PHP", "MEMBERSHIPS"], color: "#4f46e5", color2: "#7c3aed" },
-  { number: "02", title: "Commerce experiences", text: "Online stores and marketplaces that are easy to shop and easier to run.", tags: ["WOOCOMMERCE", "SHOPIFY", "DOKAN"], color: "#ef4444", color2: "#f97316" },
-  { number: "03", title: "Modern front ends", text: "Clean, fast interfaces built with React, Next.js and headless setups.", tags: ["REACT", "NEXT.JS", "HEADLESS"], color: "#0d9488", color2: "#10b981" },
+  { number: "01", title: "WordPress & platforms", text: "Custom WordPress sites, membership sites, and the PHP work that makes it fit the people using it.", tags: ["WORDPRESS", "PHP", "MEMBERSHIPS"], color: "#4f46e5", color2: "#7c3aed" },
+  { number: "02", title: "Online stores", text: "Stores and marketplaces that are easy to shop and easier to run.", tags: ["WOOCOMMERCE", "SHOPIFY", "DOKAN"], color: "#ef4444", color2: "#f97316" },
+  { number: "03", title: "Modern front ends", text: "Fast, clean front ends built with React, Next.js and headless WordPress.", tags: ["REACT", "NEXT.JS", "HEADLESS"], color: "#0d9488", color2: "#10b981" },
 ];
 
 export function ServicesScroll() {
@@ -51,7 +51,7 @@ export function ServicesScroll() {
         <div className="svc-intro">
           <div className="svc-intro-top"><span className="section-kicker">02 / WHAT I CAN DO FOR YOU</span></div>
           <h2 id="services-title">Digital things,<br /><em>done properly.</em></h2>
-          <p>Three ways I can help — pick the one that sounds like your project.</p>
+          <p>Three ways I can help. Pick the one that sounds like your project.</p>
           <span className="svc-intro-hint" aria-hidden="true">→</span>
         </div>
         {services.map((service) => <article className="svc-panel" key={service.number} style={{ "--svc-color": service.color, "--svc-color-2": service.color2 } as CSSProperties}>

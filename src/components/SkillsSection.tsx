@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type CSSProperties } from "react";
-import { siWordpress, siCss, siJavascript, siNextdotjs, siTypescript, siElementor, siWoocommerce, siShopify, siReact, siPhp } from "simple-icons";
+import { siWordpress, siCss, siJavascript, siNextdotjs, siTypescript, siElementor, siWoocommerce, siShopify, siReact, siPhp, siMysql } from "simple-icons";
 
 const skills = [
   { name: "WordPress", icon: siWordpress, category: "Platforms" },
@@ -15,6 +15,7 @@ const skills = [
   { name: "React", icon: siReact, category: "Front end" },
   { name: "Next.js", icon: siNextdotjs, color: "#c9f3de", category: "Front end" },
   { name: "PHP", icon: siPhp, category: "Back end" },
+  { name: "MySQL", icon: siMysql, category: "Back end" },
 ];
 
 export function SkillsSection() {
@@ -23,7 +24,7 @@ export function SkillsSection() {
   return <section id="skills" className="skills-section section-shell section-space" aria-labelledby="skills-title">
     <div className="skills-heading">
       <div><span className="section-kicker">THE TOOLS BEHIND THE WORK</span><h2 id="skills-title">A flexible toolkit.<br /><em>The right tool for the job.</em></h2></div>
-      <p>From custom WordPress builds to polished front ends, I pick the tools that make sense for the project.</p>
+      <p>From custom WordPress builds to front ends in Next.js, I pick the tools that make sense for the project.</p>
     </div>
     <div className="skills-grid">
       {skills.map((skill) => {

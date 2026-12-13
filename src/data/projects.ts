@@ -3,8 +3,10 @@ export type Project = {
   title: string;
   type: string;
   year: string;
+  featured?: boolean;
   summary: string;
   context: string;
+  highlights?: string[];
   contribution: string[];
   outcome: string;
   stack: string[];
@@ -21,17 +23,24 @@ export const projects: Project[] = [
   {
     slug: "mallard",
     title: "Mallard Construction & Roofing",
-    type: "Contractor web platform",
+    type: "Roofing company website",
     year: "2025",
-    summary: "One family-owned roofer, three digital experiences — from local search to a concierge luxury brand.",
-    context: "Mallard Construction & Roofing serves Oklahoma City and Fort Smith with roofing done to a higher standard. The digital presence had to carry that same standard across homeowner marketing, recruiting, and a private luxury tier — while being findable in local search.",
-    contribution: [
-      "Built the Mallard + FORTIFIED Roof page, turning an independent certification into a clear, lead-generating answer to “why upgrade to a better roof?” for storm-prone Oklahoma.",
-      "Created the Bet on Yourself recruiting page, a focused funnel that takes driven candidates from “no experience needed” to applying in one scroll.",
-      "Designed Mallard Black, a private, concierge-level roofing and exterior brand for distinctive homes — built and polished, launching soon.",
-      "Led SEO and performance work across the platform: faster page loads, cleaner structure and metadata, and stronger local visibility around Oklahoma City and Fort Smith.",
+    featured: true,
+    summary: "A family-owned roofing company. I built its FORTIFIED roof page, a hiring page, and a separate luxury brand.",
+    context: "Mallard Construction & Roofing works in Oklahoma City and Fort Smith. They needed three things online: a page that explains the FORTIFIED roof standard to homeowners, a page that brings in new workers, and a separate brand for high-end homes. They also needed local search to work harder.",
+    highlights: [
+      "Homeowners asked why they should upgrade to a better roof. I built a page that answers that question clearly.",
+      "They needed new workers, with or without experience. I built a hiring page that takes a candidate from “no experience needed” to the apply button in one scroll.",
+      "They wanted a separate brand for high-end homes. I designed Mallard Black for that.",
+      "Pages load faster and show up better in local search. I led the SEO and speed work across the site.",
     ],
-    outcome: "The FORTIFIED and recruiting pages now work as proper marketing funnels, Mallard Black is finished and ready to launch, and the whole thing sits on a 4.8-star Google rating.",
+    contribution: [
+      "Built the Mallard + FORTIFIED page. It explains the FORTIFIED roof standard to homeowners in storm-prone Oklahoma, and it brings in leads.",
+      "Built the Bet on Yourself page. It takes a candidate from “no experience needed” to the apply button in one scroll.",
+      "Designed Mallard Black, a private brand for high-end homes. It is built and polished, and it is waiting to launch.",
+      "Led the SEO and speed work across the site: faster page loads, cleaner structure and metadata, and better local visibility around Oklahoma City and Fort Smith.",
+    ],
+    outcome: "The FORTIFIED and hiring pages now bring in leads and applications. Mallard Black is finished and ready to launch.",
     stack: ["WordPress", "Elementor", "SEO", "Performance", "Brand design"],
     url: "https://www.mallardroofing.com/",
     accent: "#f97316",
@@ -49,12 +58,22 @@ export const projects: Project[] = [
   {
     slug: "blue-collar-crypto",
     title: "Blue Collar Crypto",
-    type: "Headless WordPress / product frontend",
-    year: "2025—now",
-    summary: "A responsive Next.js front end for a crypto community platform.",
-    context: "The product uses WordPress as its backend and a separate Next.js application for the community-facing experience.",
-    contribution: ["Built a responsive app shell and a CSS design token system for theme and accent switching.", "Implemented data fetching and authentication flows with TanStack Query and NextAuth.", "Collaborated with a backend developer on API contracts for custom WordPress plugins."],
-    outcome: "A modern front end that keeps evolving on top of a headless WordPress backend.",
+    type: "Crypto community website",
+    year: "2025 to now",
+    featured: true,
+    summary: "The front end of a crypto community site. WordPress runs the back end. Next.js runs what you see.",
+    context: "Blue Collar Crypto is a crypto community. WordPress runs the back end. The part members see is a separate Next.js app, and that is the part I work on.",
+    highlights: [
+      "The site can switch themes and accent colors. I built the app shell and the shared style system behind that.",
+      "Members sign in, and the app loads its data. I built the sign-in flow and the way the app loads its data.",
+      "The app talks to custom WordPress plugins. I worked with a backend developer to agree on how.",
+    ],
+    contribution: [
+      "Built the responsive app shell, and a shared style system so themes and accent colors can switch.",
+      "Built the sign-in flow with NextAuth, and the way the app loads its data with TanStack Query.",
+      "Worked with a backend developer to agree on how the app and the custom WordPress plugins talk to each other.",
+    ],
+    outcome: "The front end is live and still growing, and I am still working on it.",
     stack: ["Next.js", "React", "Headless WordPress", "TanStack Query", "NextAuth"],
     url: "https://bluecollarcrypto.io/",
     accent: "#159db8",
@@ -70,12 +89,21 @@ export const projects: Project[] = [
   {
     slug: "5d-print-factory",
     title: "5D Print Factory",
-    type: "Shopify storefront",
+    type: "Shopify store",
     year: "2024",
-    summary: "An independent Shopify sales channel for an established Etsy seller.",
-    context: "The client wanted a branded store that made products easier to browse and gave customers another way to buy outside Etsy.",
-    contribution: ["Built a custom Shopify storefront using Liquid.", "Organized products and navigation for easier discovery.", "Integrated payment options and improved everyday store workflows."],
-    outcome: "A dedicated sales channel the client now runs alongside Etsy every day.",
+    summary: "A Shopify store for an Etsy seller who wanted a shop of their own.",
+    context: "5D Print Factory was selling on Etsy. The owner wanted a shop of their own, with the brand on it, that is easier to browse.",
+    highlights: [
+      "They were selling only on Etsy. I built them a Shopify store with their brand on it.",
+      "I reorganized the products and the menus, so items are easier to find.",
+      "I set up payment options and smoothed out the day-to-day store routines.",
+    ],
+    contribution: [
+      "Built a custom Shopify store with Liquid.",
+      "Reorganized the products and the menus, so items are easier to find.",
+      "Set up payment options and improved the day-to-day store routines.",
+    ],
+    outcome: "The owner now runs the Shopify store alongside Etsy every day.",
     stack: ["Shopify", "Liquid", "E-commerce", "UX"],
     url: "https://5dprintfactory.shop/",
     accent: "#a855f7",
@@ -83,7 +111,7 @@ export const projects: Project[] = [
       cover: { src: "/projects/5d-print-factory/cover.png", alt: "5D Print Factory storefront shown in a purple project composition" },
       gallery: [
         { src: "/projects/5d-print-factory/cover.png", alt: "5D Print Factory storefront preview", label: "Storefront preview", width: 800, height: 600 },
-        { src: "/projects/5d-print-factory/hero.jpg", alt: "5D Print Factory hero — game controller holder banner", label: "Store hero", width: 1903, height: 1080 },
+        { src: "/projects/5d-print-factory/hero.jpg", alt: "5D Print Factory hero — game controller holder banner", label: "Shop hero", width: 1903, height: 1080 },
         { src: "/projects/5d-print-factory/homepage.jpg", alt: "Full 5D Print Factory homepage from top to footer", label: "Full homepage", width: 1920, height: 6252, scroll: true },
       ],
     },
@@ -91,12 +119,21 @@ export const projects: Project[] = [
   {
     slug: "chattels",
     title: "Chattels",
-    type: "Multi-vendor commerce",
-    year: "2024—25",
-    summary: "A WordPress marketplace built around the people who sell on it.",
-    context: "Chattels needed a multi-vendor store that could support onboarding, orders, shipping, and ongoing vendor relationships in one place.",
-    contribution: ["Built and launched the marketplace with WordPress, WooCommerce, and Dokan.", "Developed a custom CRM for vendor and customer management.", "Extended the platform with tailored PHP and JavaScript, including multi-vendor shipping logic."],
-    outcome: "65+ vendors joined in the first month, and the marketplace grew to 300+ regular active users.",
+    type: "Online marketplace",
+    year: "2024 to 2025",
+    summary: "An online marketplace for furniture and appliances, where many vendors sell in one place.",
+    context: "Chattels needed one store where many vendors could sell. Vendors had to be able to join, get their orders and handle shipping, all in the same place.",
+    highlights: [
+      "Many vendors, one store. I built the marketplace with WordPress, WooCommerce and Dokan.",
+      "Orders and shipping across many vendors get messy. I wrote custom PHP and JavaScript for that, including the shipping logic.",
+      "The team needed to keep track of vendors and customers. I built a CRM for it.",
+    ],
+    contribution: [
+      "Built and launched the marketplace with WordPress, WooCommerce and Dokan.",
+      "Built a custom CRM to manage vendors and customers.",
+      "Extended the platform with custom PHP and JavaScript, including the shipping logic for multiple vendors.",
+    ],
+    outcome: "65+ vendors joined in the first month. The marketplace grew to 300+ regular users.",
     stack: ["WordPress", "WooCommerce", "Dokan", "PHP", "JavaScript"],
     url: "https://web.archive.org/web/20250514041209/https://chattels.ng/",
     urlLabel: "View archived version",
@@ -113,12 +150,22 @@ export const projects: Project[] = [
   {
     slug: "true-faith-journal",
     title: "True Faith Journal",
-    type: "Membership platform",
+    type: "Membership website",
     year: "2024",
-    summary: "A digital space for devotional reading and AI-assisted journaling.",
-    context: "True Faith Journal brings devotional content, personal reflection, and membership features together in a single experience.",
-    contribution: ["Built membership features, dynamic user roles, and secure signup flows.", "Developed AI-assisted journaling and a daily scripture streak feature.", "Continued filtering spam signups after launch."],
-    outcome: "Paying subscribers stayed on for more than six months after launch.",
+    summary: "A membership website for devotionals and journaling, with an AI tool that helps members write.",
+    context: "True Faith Journal needed one place for devotionals, personal journaling and memberships. Members also had to be able to sign up safely.",
+    highlights: [
+      "They wanted devotionals, journaling and memberships in one place. I built that.",
+      "I built an AI tool that helps members write their journal entries.",
+      "I built a daily scripture streak, so members have a reason to come back every day.",
+      "Spam signups kept coming after launch. I kept filtering them out.",
+    ],
+    contribution: [
+      "Built the membership features, user roles, and a secure sign-up flow.",
+      "Built the AI-assisted journaling and the daily scripture streak.",
+      "Kept filtering spam signups after launch.",
+    ],
+    outcome: "Paying subscribers stayed for more than six months after launch.",
     stack: ["WordPress", "Memberships", "AI integration", "Authentication"],
     url: "https://truefaithjournal.com/",
     accent: "#4c6ef5",

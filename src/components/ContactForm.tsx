@@ -26,11 +26,11 @@ export function ContactForm() {
 
   return <form className="contact-form" onSubmit={handleSubmit}>
     <div className="form-heading"><span>START A PROJECT</span><span>↗</span></div>
-    <div className="form-fields"><label>Your name <input name="name" type="text" autoComplete="name" placeholder="How should I call you?" maxLength={100} required /></label><label>Email address <input name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} required /></label></div>
+    <div className="form-fields"><label>Your name <input name="name" type="text" autoComplete="name" placeholder="What should I call you?" maxLength={100} required /></label><label>Email address <input name="email" type="email" autoComplete="email" placeholder="you@example.com" maxLength={254} required /></label></div>
     <label>What can I help with? <select name="service" defaultValue="" required><option value="" disabled>Choose a starting point</option><option>WordPress or a custom platform</option><option>Commerce or online store</option><option>React or Next.js front end</option><option>Something else</option></select></label>
-    <label>Tell me a little about it <textarea name="message" placeholder="The idea, the challenge, the timeline — anything useful to know..." rows={5} minLength={10} maxLength={5000} required /></label>
+    <label>Tell me a little about it <textarea name="message" placeholder="The idea, the challenge, the timeline. Anything useful to know." rows={5} minLength={10} maxLength={5000} required /></label>
     <div className="form-trap" aria-hidden="true"><label>Leave this field empty<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
-    <button className="button button-primary form-submit" type="submit" disabled={state === "sending"}>{state === "sending" ? "Sending…" : "Send the details"}<span aria-hidden="true">↗</span></button>
-    <p className="form-feedback" role="status" aria-live="polite">{state === "sent" ? "Thanks — your message is on its way. I’ll reply by email." : state === "error" ? <>{error} You can also <a href="mailto:adetunjitiamiyu5@gmail.com">email me directly</a>.</> : "No long brief needed. A few sentences are enough to start."}</p>
+    <button className="button button-primary form-submit" type="submit" disabled={state === "sending"}>{state === "sending" ? "Sending…" : "Send it over"}<span aria-hidden="true">↗</span></button>
+    <p className="form-feedback" role="status" aria-live="polite">{state === "sent" ? "Thanks. Your message is on its way. I’ll reply by email." : state === "error" ? <>{error} You can also <a href="mailto:adetunjitiamiyu5@gmail.com">email me directly</a>.</> : "No long brief needed. A few sentences are enough to start."}</p>
   </form>;
 }
